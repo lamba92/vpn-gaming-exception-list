@@ -1,0 +1,48 @@
+# --- League of Legends & Riot Games ---
+riotgames.com
+leagueoflegends.com
+pvp.net
+riotcdn.net
+riotcdn.com
+account.riotgames.com
+wr-m-d.net
+anticheat-expert.riotgames.com
+104.160.128.0/19
+192.64.168.0/21
+185.40.64.0/22
+172.65.0.0/16
+103.240.224.0/22
+43.229.64.0/22
+
+# --- Steam (Store & Downloads) ---
+steampowered.com
+steamcommunity.com
+steamgames.com
+steamusercontent.com
+steamcontent.com
+steamstatic.com
+akamaihd.net
+103.10.124.0/24
+103.28.54.0/23
+146.66.152.0/21
+155.133.224.0/19
+162.254.192.0/21
+185.25.180.0/22
+208.64.200.0/22
+208.78.164.0/22
+
+# --- Helldivers 2 (P2P & PSN) ---
+# Note: P2P Games are hard to list fully, but these cover the handshake.
+api.helldivers2.com
+52.192.0.0/11
+54.230.0.0/16
+13.32.0.0/15
+
+# --- Discord ---
+discord.com
+discordapp.com
+discordapp.net
+discord.gg
+discord.media
+discordcdn.com
+gateway.discord.gg
