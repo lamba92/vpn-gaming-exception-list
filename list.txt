@@ -14,6 +14,60 @@ anticheat-expert.riotgames.com
 103.240.224.0/22
 43.229.64.0/22
 
+# --- League of Legends & Riot Games (Expanded) ---
+
+# Core & Base Domains
+riotgames.com
+leagueoflegends.com
+pvp.net
+riotcdn.net
+riotcdn.com
+wr-m-d.net
+riot.com
+
+# Client, Authentication & Account
+account.riotgames.com
+auth.riotgames.com
+entitlements.auth.riotgames.com
+playerpreferences.riotgames.com
+rpg.riotgames.com
+
+# Anti-Cheat (Vanguard)
+anticheat-expert.riotgames.com
+
+# Voice Chat (Vivox)
+vivox.com
+lolxp.vivox.com
+lolxp.www.vivox.com
+riotp0use1.vivox.com
+
+# Patching, In-Game Store & Match History
+akamaihd.net
+lolstatic-a.akamaihd.net
+lolstore-a.akamaihd.net
+riotgamespatcher-a.akamaihd.net
+hwcdn.net
+cds.s4a8x2q3.hwcdn.net
+kaxsdc.com
+prod02.kaxsdc.com
+acs.leagueoflegends.com
+matchhistory.na.leagueoflegends.com
+store.na2.lol.riotgames.com
+
+# Other Riot Titles & Ecosystems
+playvalorant.com
+playruneterra.com
+teamfighttactics.leagueoflegends.com
+lolesports.com
+
+# Known IPs & Subnets
+104.160.128.0/19
+192.64.168.0/21
+185.40.64.0/22
+172.65.0.0/16
+103.240.224.0/22
+43.229.64.0/22
+
 # --- Steam (Store & Downloads) ---
 steampowered.com
 steamcommunity.com
