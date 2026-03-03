@@ -24,6 +24,7 @@ riotcdn.net
 riotcdn.com
 wr-m-d.net
 riot.com
+account.riotgames.com
 
 # Client, Authentication & Account
 account.riotgames.com
